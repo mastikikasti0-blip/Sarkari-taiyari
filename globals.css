@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 33 33% 97%; /* #FAF5EF Off-white */
+    --foreground: 221 55% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 221 55% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 221 55% 15%;
+    --primary: 39 93% 55%; /* #F7B620 Saffron */
+    --primary-foreground: 221 55% 10%;
+    --secondary: 221 55% 23%; /* #1A2F59 Navy Blue */
+    --secondary-foreground: 33 33% 98%;
+    --muted: 33 20% 90%;
+    --muted-foreground: 221 30% 40%;
+    --accent: 39 93% 55%;
+    --accent-foreground: 221 55% 10%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 221 20% 85%;
+    --input: 221 20% 85%;
+    --ring: 39 93% 55%;
+    --radius: 1rem;
+  }
+  .dark {
+    --background: 221 55% 10%;
+    --foreground: 33 33% 98%;
+    --card: 221 55% 12%;
+    --card-foreground: 33 33% 98%;
+    --popover: 221 55% 12%;
+    --popover-foreground: 33 33% 98%;
+    --primary: 39 93% 55%;
+    --primary-foreground: 221 55% 10%;
+    --secondary: 221 55% 23%;
+    --secondary-foreground: 33 33% 98%;
+    --muted: 221 30% 20%;
+    --muted-foreground: 221 20% 70%;
+    --accent: 39 93% 55%;
+    --accent-foreground: 221 55% 10%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 221 30% 20%;
+    --input: 221 30% 20%;
+    --ring: 39 93% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
+
+.hindi-text {
+  font-family: 'Inter', sans-serif;
+}
